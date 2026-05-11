@@ -1,3 +1,3 @@
 #!/bin/bash
-cd /home/ec2-user/aws-codedeploy-demo
+cd /home/ec2-user/demo-app
 npm install
